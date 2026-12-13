@@ -1,19 +1,21 @@
 # 🏈 Beyond Straight-Line Speed: Combine Braking and Rookie WR Separation
 
-<p align="center">
+<div align="center">
   <strong>Can a wide receiver's braking mechanics help explain the separation he creates?</strong>
-</p>
+</div>
 
-<p align="center">
+<br>
+
+<div align="center">
   <img src="images/project_cover.png" alt="NFL Combine Braking and Rookie WR Separation Project Cover" width="100%">
-</p>
+</div>
 
-<p align="center">
+<div align="center">
   <img src="https://img.shields.io/badge/Competition-NFL%20Big%20Data%20Bowl%202027-orange">
   <img src="https://img.shields.io/badge/Language-Python-blue">
   <img src="https://img.shields.io/badge/Analysis-Statistical%20Modeling-purple">
   <img src="https://img.shields.io/badge/Status-Completed-success">
-</p>
+</div>
 
 ---
 
@@ -68,27 +70,31 @@ The analysis found a positive association between the engineered Combine deceler
 ## 📈 Visual Analysis
 
 ### 1. Combine Deceleration vs. Rookie Separation
-<p align="center">
+<div align="center">
   <img src="images/figure_1_deceleration_vs_separation.png" width="100%" alt="Combine Deceleration vs Rookie Separation">
-</p>
+</div>
+
 The scatterplot examines the relationship between the engineered deceleration feature and mean separation on OUT routes. The positive trend is visible, although substantial player-to-player variation remains.
 
 ### 2. Actual vs. Predicted Separation
-<p align="center">
+<div align="center">
   <img src="images/figure_2_actual_vs_predicted.png" width="100%" alt="Actual vs Predicted Separation">
-</p>
+</div>
+
 LOOCV predictions follow the central range of actual separation values but tend to compress extreme outcomes. The model is not precise for every player.
 
 ### 3. Residuals vs. Fitted Values
-<p align="center">
+<div align="center">
   <img src="images/figure_3_residuals_vs_fitted.png" width="100%" alt="Residuals vs Fitted Values">
-</p>
+</div>
+
 Residual diagnostics are used to examine systematic patterns and assess the behavior of regression errors.
 
 ### 4. Normal Q-Q Plot
-<p align="center">
+<div align="center">
   <img src="images/figure_4_residuals_qq.png" width="100%" alt="Normal Q-Q Plot of Regression Residuals">
-</p>
+</div>
+
 The Q-Q plot is used to evaluate departures from normality, particularly in the tails of the residual distribution.
 
 ---
@@ -129,7 +135,7 @@ Sensitivity analyses were performed by excluding selected influential observatio
 
 ## 🛠️ Technologies Used
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
@@ -137,7 +143,7 @@ Sensitivity analyses were performed by excluding selected influential observatio
   <img src="https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge">
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
-</p>
+</div>
 
 - **Python** (Core language)
 - **Pandas & NumPy** (Data processing)
@@ -146,26 +152,51 @@ Sensitivity analyses were performed by excluding selected influential observatio
 - **Matplotlib & Seaborn** (Data visualization)
 - **Kaggle Notebooks** (Environment)
 
----
-
 ## 📂 Repository Structure
 
-```text
-nfl-combine-rookie-wr-separation/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── notebooks/
-│   └── nfl_big_data_bowl_2027_analysis.ipynb
-│
-├── reports/
-│   └── project_summary.pdf
-│
-├── images/
-│   ├── project_cover.png
-│   ├── figure_1_deceleration_vs_separation.png
-│   ├── figure_2_actual_vs_predicted.png
-│   ├── figure_3_residuals_vs_fitted.png
-│   └── figure_4_residuals_qq.png
+- **README.md**
+- **notebook/** (Contains the Jupyter Notebook)
+- **reports/** (Contains the PDF Summary)
+- **images/** (Contains charts and cover images)
+
+---
+
+## 📄 Project Report
+
+- 📑 [View the Project Summary PDF](reports/project_summary.pdf)
+- 💻 [Explore the Jupyter Notebook](notebook/nfl_big_data_bowl_2027_analysis.ipynb)
+- 🏆 [NFL Big Data Bowl 2027 Competition](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027)
+
+---
+
+## ⚠️ Limitations
+
+- The analytical cohort is relatively small, containing 46 players.
+- Draft year is used as a proxy for rookie season.
+- The minimum qualifying OUT-route threshold may introduce selection bias.
+- Player-level mean separation hides play-to-play variation.
+- The engineered deceleration measure may be affected by tracking noise and drill execution.
+- LOOCV provides internal validation, not independent external validation.
+- Observational relationships cannot establish causality.
+
+The findings should therefore be interpreted as exploratory evidence.
+
+---
+
+## 🔍 Conclusion
+
+This project explores how Combine route deceleration relates to rookie wide receiver separation. The analysis identifies a positive association and modest predictive improvement over a mean-only baseline. However, considerable variability remains, and the model does not accurately capture all high- and low-separation outcomes.
+
+The findings highlight the potential value of examining movement mechanics alongside traditional athletic measurements while emphasizing the importance of careful statistical interpretation.
+
+---
+
+## 👨‍💻 Author
+
+**Garaga Sravan Revanth**
+
+Aspiring Data Engineer | Data Analytics | Python | SQL | Azure
+
+[GitHub Profile](https://github.com/RevanthGaraga7)
+
+*Exploring the relationship between athletic movement and football performance through data.*
